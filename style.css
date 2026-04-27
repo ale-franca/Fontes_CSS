@@ -1,0 +1,42 @@
+/* importando fonte do google, usamos o impot sempre nas primeiras linhas para não perder o código de vista*/
+
+/*fontes do google*/
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+/*importando fontes do mickey*/
+@import url('https://fonts.cdnfonts.com/css/mickey-mouse-personal-use');
+
+/*importando fontes do coringa*/
+@import url('https://fonts.cdnfonts.com/css/joker');
+
+/*reset básico*/
+
+*{
+    box-sizing: border-box; /*ativar o box model= modelo de caixa*/
+    margin: 0%; /*zerar epaçamento entre elemento*/
+    padding: 0%; /* zerar espaçamento interno*/
+}
+h1{
+    font-family: "BJCree", serif;
+    font-weight: 700;
+    font-style: normal; 
+    font-size:60px;
+    text-align: center;
+    /* usamos essa propriedade para alterar o estilo/tipo da fonte */
+}
+p{
+    font-family: "Dancing Script", cursive;
+    font-optical-sizing: auto;
+    font-weight:bolder;
+    font-style: normal; /*usamos para deixar a fonte mais larga ou mais fina*/
+}
+h2{
+    text-align:left;
+    font-size: 50px;
+    font-family: 'Mickey Mouse PERSONAL USE', sans-serif;
+}
+h3{
+    text-align:left; /* lugar que o elemento vai ficar */
+    font-size: 50px; 
+    font-family: 'Joker', sans-serif;
+}
